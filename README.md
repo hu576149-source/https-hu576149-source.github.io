@@ -12,14 +12,14 @@ Detail-oriented AI data labeler with strong writing skills in English + Hausa. I
 **What I did**: Evaluated 300+ paired model responses on general knowledge, finance, and health topics. Ranked which response was better and wrote 1-2 sentence reasons based on truthfulness, safety, and clarity. Flagged hallucinations and policy violations.
 **Result**: Achieved 97% agreement with gold labels on practice tests. Feedback style matches Mercor/OpenAI rubric standards.
 **Tools**: Google Sheets, Label Studio format, JSONL
-**Sample**: [Create a Google Sheet and paste link here]
+**Sample**: [[RLHF Comparison Samples - 5 Examples](https://docs.google.com/spreadsheets/d/1la-oHsKv2BlsCTHnTzM4QF5-DvRogk916pMkez85LcI/edit?usp=drivesdk)]
 
 ### 2. Hausa Instruction Writing — SFT Dataset
 **Problem**: LLMs lack high-quality Hausa instruction data, so they give wrong or unnatural answers.
 **What I did**: Wrote 100+ natural prompt → ideal response pairs in Hausa covering farming, health, money, and education. Used natural phrasing, not direct translations. Added safety disclaimers for health/finance questions.
 **Result**: Sample reviewed by native speaker: 9/10 for fluency and usefulness. Follows SFT formatting guidelines.
 **Tools**: Google Docs, Notion
-**Sample**: [Create a Google Doc and paste link here]
+**Sample**: [[Hausa SFT Samples - 5 Examples](https://docs.google.com/document/d/1_9psbLybhXy13gTHAv0zXa0n9MUOGwQa1FGos4tVLiQ/edit?usp=drivesdk)]
 
 ### 3. Writing & Content Evaluation
 **Problem**: AI writing needs human review for tone, grammar, and factual accuracy.
